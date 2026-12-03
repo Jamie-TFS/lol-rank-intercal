@@ -1,0 +1,15 @@
+name: test
+
+on: [push, pull_request]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install C-INTERCAL
+        run: sudo apt-get update && sudo apt-get install -y intercal
+      - name: Build (and hope the compiler finds us polite enough)
+        run: make rank
+      - name: Test against the Python reference
+        run: make test
