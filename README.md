@@ -1,3 +1,6 @@
+![language: INTERCAL](https://img.shields.io/badge/language-INTERCAL-blueviolet)
+![politeness: sufficient](https://img.shields.io/badge/politeness-sufficient-blue)
+
 # lol-rank-intercal
 
 A League of Legends rank calculator written in INTERCAL, the language that refuses to compile your code if you don't say please.
